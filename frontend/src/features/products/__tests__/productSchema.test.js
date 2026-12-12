@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { productSchema } from './productSchema.js'
+import { productSchema } from '../productSchema.js'
 
 const validProduct = {
   name: 'Laptop Pro 14',
